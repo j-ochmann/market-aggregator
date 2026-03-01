@@ -1,0 +1,29 @@
+### Jazyky a frameworky ###
+node_modules/            # Závislosti pro JavaScript/Node.js
+__pycache__/             # Kompilovaný Python kód
+*.py[cod]                # Python soubory
+.venv/                   # Virtuální prostředí Pythonu
+venv/
+target/                  # Buildy pro Rust/Java
+
+### Bezpečnost (NEPUSHLOVAT!) ###
+.env                     # API klíče, hesla a tajné proměnné
+*.env
+*.pem                    # Soukromé klíče
+auth.json                # Autentizační tokeny
+
+### Operační systém a IDE ###
+.DS_Store                # MacOS smetí
+Thumbs.db                # Windows smetí
+.vscode/                 # Nastavení VS Code (pokud ho nechcete sdílet)
+.idea/                   # Nastavení JetBrains (PyCharm, IntelliJ)
+*.swp                    # Dočasné soubory editoru Vim
+dist/                    # Výsledné buildy
+build/
+*.log                    # Logy aplikací
+npm-debug.log*
+yarn-error.log*
+.DS_Store
+
+# Prisma (vygenerované soubory, které se tvoří při buildu)
+/prisma/migrations/
